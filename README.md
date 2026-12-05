@@ -1,2 +1,2 @@
 # Healthcare_Managment
-Healthcare Data Analysis using Python, Pandas, NumPy, Matplotlib, Seaborn and SciPy. Exploring patient demographics, medical conditions, hospital admissions and billing trends.
+A Python-based healthcare data analysis project that explores patient demographics, medical conditions, hospital admissions, billing patterns, insurance providers, and length of hospital stays. Using libraries such as Pandas, NumPy, Matplotlib, Seaborn, and SciPy, the project performs data cleaning, statistical analysis, and data visualization to identify meaningful patterns and insights from healthcare records.
